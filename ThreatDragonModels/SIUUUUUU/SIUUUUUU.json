@@ -43,6 +43,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -126,7 +127,6 @@
               ]
             },
             "id": "9452c39b-d1c4-4ab5-a83c-bce1b72df636",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "UŻYTKOWNIK",
@@ -150,7 +150,7 @@
             },
             "attrs": {
               "text": {
-                "text": "APLIKACJA \nLINI\nLOTNICZYCH"
+                "text": "APLIKACJA \nLINI\nBACKEND\nLOTNICZYCH"
               },
               "body": {
                 "stroke": "#333333",
@@ -160,6 +160,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -243,10 +244,9 @@
               ]
             },
             "id": "db3066ae-1efa-4b2a-ba32-16292793779a",
-            "zIndex": 2,
             "data": {
               "type": "tm.Process",
-              "name": "APLIKACJA \nLINI\nLOTNICZYCH",
+              "name": "APLIKACJA \nLINI\nBACKEND\nLOTNICZYCH",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -824,6 +824,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -907,7 +908,6 @@
               ]
             },
             "id": "5603f742-4b8a-454a-ab44-06116ca8acf6",
-            "zIndex": 11,
             "data": {
               "type": "tm.Actor",
               "name": "SYSTEM LINI LOTNICZYCH",
@@ -941,6 +941,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 12,
             "ports": {
               "groups": {
                 "top": {
@@ -1024,7 +1025,6 @@
               ]
             },
             "id": "c5cc01d2-96b8-4af6-b130-3f6b8648ec49",
-            "zIndex": 12,
             "data": {
               "type": "tm.Process",
               "name": "E-PŁATNOŚCI",
@@ -1061,6 +1061,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 13,
             "ports": {
               "groups": {
                 "top": {
@@ -1144,7 +1145,6 @@
               ]
             },
             "id": "41256e0a-6a8f-4d5c-aaa6-f59ee60813e1",
-            "zIndex": 13,
             "data": {
               "type": "tm.Process",
               "name": "SERWIS\nREZERWACJI",
@@ -1181,6 +1181,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 14,
             "ports": {
               "groups": {
                 "top": {
@@ -1264,7 +1265,6 @@
               ]
             },
             "id": "ceacbc21-c81d-4e04-96b5-60b569ed1295",
-            "zIndex": 14,
             "data": {
               "type": "tm.Process",
               "name": "GENEROWANIE \nBILETÓW \n",
@@ -1301,6 +1301,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 15,
             "ports": {
               "groups": {
                 "top": {
@@ -1384,7 +1385,6 @@
               ]
             },
             "id": "2ca25b7d-fc9a-4c64-9b31-f90bec91313c",
-            "zIndex": 15,
             "data": {
               "type": "tm.Process",
               "name": "UWIERZYTELNIANIE",
@@ -1421,6 +1421,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 16,
             "ports": {
               "groups": {
                 "top": {
@@ -1504,7 +1505,6 @@
               ]
             },
             "id": "653db916-a0d8-49a2-937c-5abd615b345d",
-            "zIndex": 16,
             "data": {
               "type": "tm.Actor",
               "name": "DOSTAWCA PŁATNOŚCI",
@@ -1562,62 +1562,132 @@
               "cell": "2ca25b7d-fc9a-4c64-9b31-f90bec91313c",
               "port": "c42005e8-e0e2-451c-9a71-b5eec6091e33"
             },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            },
             "vertices": [
               {
                 "x": 670,
                 "y": 440
               }
             ]
+          },
+          {
+            "position": {
+              "x": 340,
+              "y": 320
+            },
+            "size": {
+              "width": 60,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "APLIKACJA \nLINI LOTNICZYCH FRONEND"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "e784a144-f45a-4a12-a78d-b1f559cde4d2"
+                },
+                {
+                  "group": "right",
+                  "id": "3d33107d-b106-4f59-a1d2-8e3732a586eb"
+                },
+                {
+                  "group": "bottom",
+                  "id": "fa31ce1a-24f0-4c8f-a830-974b94e479fc"
+                },
+                {
+                  "group": "left",
+                  "id": "bb9acfbe-c233-4907-8ad2-60325b65a7c4"
+                }
+              ]
+            },
+            "id": "02daa80f-500b-496d-a0e9-86c5d2cb77d3",
+            "zIndex": 18,
+            "data": {
+              "type": "tm.Process",
+              "name": "APLIKACJA \nLINI LOTNICZYCH FRONEND",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
           }
         ]
       }
