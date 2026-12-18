@@ -150,7 +150,7 @@
             },
             "attrs": {
               "text": {
-                "text": "APLIKACJA \nLINI\nBACKEND\nLOTNICZYCH"
+                "text": "APLIKACJA \nLINI\nLOTNICZYCH\nBACKEND"
               },
               "body": {
                 "stroke": "#333333",
@@ -246,7 +246,7 @@
             "id": "db3066ae-1efa-4b2a-ba32-16292793779a",
             "data": {
               "type": "tm.Process",
-              "name": "APLIKACJA \nLINI\nBACKEND\nLOTNICZYCH",
+              "name": "APLIKACJA \nLINI\nLOTNICZYCH\nBACKEND",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -257,6 +257,13 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
